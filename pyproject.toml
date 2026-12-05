@@ -1,0 +1,8 @@
+[project]
+name = "contract-edge"
+version = "0.1.0"
+description = "Size a binary event contract from a probability, a price, a fee, and a bankroll cap."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
